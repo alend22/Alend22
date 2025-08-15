@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Alen Mason Davison
+💻 Aspiring AI & Python Developer | CS50x, CS50P, CS50AI Graduate  
+🚀 Passionate about Artificial Intelligence, Data Science, and Web Development  
+🤝 Member of Kish AI Organization  
 
-<!--
-**alend22/Alend22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠 Skills & Tools
+- **Languages:** Python, JavaScript, HTML, CSS, SQL  
+- **Frameworks:** Flask, Pandas, NumPy, TensorFlow, Scikit-learn  
+- **Concepts:** Machine Learning, AI Search, Web Development, Data Analysis  
+- **Soft Skills:** Communication, Client Relations, Teamwork
 
-Here are some ideas to get you started:
+## 📂 Featured Projects
+1. **[AI Tic-Tac-Toe Bot](link-to-repo)** – Minimax algorithm-based AI player in Python  
+2. **[Shopping Purchase Predictor](link-to-repo)** – KNN model predicting online purchases  
+3. **[Crossword Puzzle Generator](link-to-repo)** – Constraint satisfaction-based puzzle maker  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Contact Me:**  
+- Email: alenmasond@gmail.com  
+- LinkedIn: [YourLinkedInProfile](link)  
+- GitHub: [YourGitHubUsername](link)
+
